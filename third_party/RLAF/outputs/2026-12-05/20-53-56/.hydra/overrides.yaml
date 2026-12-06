@@ -1,0 +1,2 @@
+- solver.solver=glucose
+- dataset.eval_path=/home/arthur/g4satbench/easy/3-sat/test/*.cnf

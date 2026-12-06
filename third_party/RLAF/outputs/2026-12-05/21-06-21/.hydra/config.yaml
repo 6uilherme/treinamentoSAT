@@ -1,0 +1,19 @@
+checkpoint: runs/GNN/best.pt
+save_file: solver_stats.csv
+dataset:
+  eval_path: /home/arthur/g4satbench/easy/3-sat/test/**/*.cnf
+solver:
+  solver: null
+  num_workers: 8
+  params:
+    cpu-lim: 36000
+    rnd-freq: 0.0
+    K: 0.1
+loader:
+  batch_size: 200
+  num_neighbors: 128
+  num_workers: 0
+is_supervised: false
+pred_scale: 1.0
+seed: 1729
+model_name: GNN_Glucose_3SAT

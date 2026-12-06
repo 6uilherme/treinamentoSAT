@@ -1,0 +1,9 @@
+[submodule "third_party/G4SATBench"]
+	path = third_party/G4SATBench
+	url = https://github.com/zhaoyu-li/G4SATBench.git
+[submodule "third_party/RLAF"]
+	path = third_party/RLAF
+	url = https://github.com/toenshoff/RLAF.git
+[submodule "third_party/sat-expressivity"]
+	path = third_party/sat-expressivity
+	url = https://github.com/sakupeltonen/sat-expressivity.git
